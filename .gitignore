@@ -1,0 +1,27 @@
+# Visual Studio / MSBuild build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+*.recipe
+
+# Visual Studio local files
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# OS junk
+Thumbs.db
+.DS_Store
