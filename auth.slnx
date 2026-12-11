@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="auth/auth.vcxproj" />
+  <Project Path="auth/auth.vcxproj" Id="f0ca0ccd-8e7d-49a7-912a-6d919a1df2b5" />
 </Solution>
